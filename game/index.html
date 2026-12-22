@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bay Kart GP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Bay Kart GP game canvas"></canvas>
+
+  <section id="menu" class="overlay">
+    <div class="menu-card">
+      <p class="eyebrow">SUNSET HARBOUR · 8 KARTS · 3 LAPS</p>
+      <h1>Lantern Bay<br>Kart GP</h1>
+      <p class="tagline">Drift the harbour bends, grab a <b>?</b> crate, and be first
+        across the lantern gantry. Leaders get peel traps — trailers get comet shells.</p>
+      <div class="controls">
+        <div><kbd>W</kbd><kbd>↑</kbd><span>accelerate</span></div>
+        <div><kbd>A</kbd><kbd>D</kbd><kbd>←</kbd><kbd>→</kbd><span>steer</span></div>
+        <div><kbd>S</kbd><kbd>↓</kbd><span>brake</span></div>
+        <div><kbd>Shift</kbd><span>drift for boost</span></div>
+        <div><kbd>Space</kbd><span>use item</span></div>
+        <div><kbd>Mouse</kbd><span>hold to steer + drive, click item slot</span></div>
+        <div><kbd>P</kbd><span>pause</span></div>
+        <div><kbd>R</kbd><span>restart</span></div>
+      </div>
+      <button id="start-btn" type="button">🏁 Start Race</button>
+      <p class="hint">Tip: the paved apron on the pier straight is a shortcut — its boost pads are faster than the racing line.</p>
+    </div>
+  </section>
+
+  <nav id="toolbar" aria-label="Race controls">
+    <button id="item-btn" type="button">★ Use Item</button>
+    <button id="pause-btn" type="button">⏸ Pause</button>
+    <button id="sound-btn" type="button">🔊 Sound</button>
+  </nav>
+
+  <div id="results-bar" class="hidden">
+    <button id="again-btn" type="button">↻ Race Again</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
